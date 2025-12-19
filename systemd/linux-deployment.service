@@ -1,0 +1,11 @@
+[Unit]
+Description=DevOps Linux Service App
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/javierlx/linux-service-deployment/app/app.py
+Restart=always
+User=javierlx
+
+[Install]
+WantedBy=multi-user.target
